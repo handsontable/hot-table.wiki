@@ -1,6 +1,6 @@
 ### Version 0.2.x uses Polymer ^1.0.0.
 
-## Changes:
+## Major changes:
 - Attributes defined in camelCase style will no longer support.
 
   ```html
