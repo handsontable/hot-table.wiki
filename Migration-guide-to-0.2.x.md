@@ -14,7 +14,7 @@
     <hot-column value="name.last" read-only></hot-column>
   </hot-table>
   ```
-- Templates in declarative renderers and editors must have `is="dom-template"` attribute. Additionaly value binded to renderer or editor template is always available under `value` property.
+- Templates in declarative renderers and editors must have `is="dom-template"` attribute. Additionaly binded cell value to renderer or editor template is always available under `value` property.
 
   ```html
   <!-- Before: -->
